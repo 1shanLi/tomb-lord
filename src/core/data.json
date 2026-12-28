@@ -1,0 +1,1295 @@
+{
+ "rules": {
+  "fps": 60,
+  "life": 100,
+  "lifeUp": 10,
+  "xp0": 100,
+  "xpBy": 1.25,
+  "rageMax": 100,
+  "potions": 3,
+  "heal": 0.35,
+  "potionWait": 60,
+  "heroR": 0.4,
+  "heroSpeed": 5,
+  "accel": 6,
+  "buffer": 12,
+  "crit": 0.05,
+  "critBy": 1.5,
+  "vuln": 1.2,
+  "drCap": 0.85,
+  "drPer": 50,
+  "thaw": 60,
+  "upHp": 1.15,
+  "upDmg": 1.1,
+  "xpA": 0.2,
+  "xpB": 1.4,
+  "calm": 240,
+  "calmStep": 60,
+  "calmLoss": 5,
+  "skillCap": 5,
+  "drop": {
+   "mob": {
+    "chance": 0.08,
+    "n": 1,
+    "w": [
+     50,
+     35,
+     13,
+     2
+    ]
+   },
+   "elite": {
+    "chance": 1,
+    "n": 2,
+    "w": [
+     0,
+     40,
+     45,
+     15
+    ],
+    "least": 2
+   },
+   "boss": {
+    "chance": 1,
+    "n": 4,
+    "w": [
+     0,
+     20,
+     50,
+     30
+    ],
+    "least": 3
+   }
+  },
+  "dry": 3600,
+  "score": [
+   0.6,
+   0.4
+  ],
+  "bag": 30,
+  "potionDrop": {
+   "mob": 0.05,
+   "elite": 1
+  },
+  "price": {
+   "item": [
+    1,
+    3,
+    8,
+    20
+   ],
+   "low": 1,
+   "high": 3,
+   "ticket": 10,
+   "potion": 10
+  },
+  "budget": 10,
+  "per": 5,
+  "cap": 16,
+  "mix": 3,
+  "respec": 10,
+  "rift": {
+   "mob": 1,
+   "elite": 10,
+   "full": 100
+  },
+  "sight": 10,
+  "wake": 30
+ },
+ "skills": {
+  "SK-01": {
+   "id": "SK-01",
+   "name": "裂骨劈",
+   "tags": [
+    "basic",
+    "physical"
+   ],
+   "unlock": 1,
+   "text": "100%",
+   "grow": "倍率 +10%",
+   "shape": "扇形 90°，半径 2.5 m",
+   "gain": 10,
+   "cost": 0,
+   "cooldown": 0,
+   "form": "sector",
+   "arc": 90,
+   "r": 2.5,
+   "mult": 1,
+   "up": 0.1,
+   "wind": 8,
+   "active": 2,
+   "rest": 12,
+   "cancel": 6
+  },
+  "SK-02": {
+   "id": "SK-02",
+   "name": "裂地猛击",
+   "tags": [
+    "core",
+    "physical",
+    "area",
+    "control"
+   ],
+   "unlock": 2,
+   "text": "180%，减速 30% 持续 2 秒",
+   "grow": "倍率 +15%",
+   "shape": "扇形 120°，半径 4 m",
+   "gain": 0,
+   "cost": 30,
+   "cooldown": 0,
+   "form": "sector",
+   "arc": 120,
+   "r": 4,
+   "mult": 1.8,
+   "up": 0.15,
+   "wind": 15,
+   "active": 2,
+   "rest": 20,
+   "cancel": 10,
+   "slow": {
+    "by": 0.3,
+    "frames": 120
+   }
+  },
+  "SK-03": {
+   "id": "SK-03",
+   "name": "旋风斩",
+   "tags": [
+    "core",
+    "channel",
+    "physical",
+    "area"
+   ],
+   "unlock": 5,
+   "text": "每 0.25 秒一段 40%，引导时移速 −30%",
+   "grow": "每段 +6%",
+   "shape": "以自身为圆心，半径 3 m",
+   "gain": 0,
+   "cost": 5,
+   "cooldown": 0,
+   "form": "circle",
+   "r": 3,
+   "mult": 0.4,
+   "up": 0.06,
+   "wind": 6,
+   "active": 0,
+   "rest": 8,
+   "cancel": 0,
+   "tick": 15,
+   "moveBy": 0.7
+  },
+  "SK-04": {
+   "id": "SK-04",
+   "name": "跃击",
+   "tags": [
+    "move",
+    "physical",
+    "area",
+    "control"
+   ],
+   "unlock": 3,
+   "text": "150%，眩晕 0.5 秒",
+   "grow": "倍率 +15%",
+   "shape": "跳向目标点，最远 8 m，落地圆半径 2.5 m",
+   "gain": 15,
+   "cost": 0,
+   "cooldown": 480,
+   "form": "circle",
+   "r": 2.5,
+   "range": 8,
+   "mult": 1.5,
+   "up": 0.15,
+   "wind": 6,
+   "active": 2,
+   "rest": 14,
+   "cancel": 6,
+   "air": 30,
+   "stun": 30
+  },
+  "SK-05": {
+   "id": "SK-05",
+   "name": "战吼",
+   "tags": [
+    "buff"
+   ],
+   "unlock": 4,
+   "text": "伤害 ×1.2（独立乘区），持续 6 秒",
+   "grow": "持续 +1 秒",
+   "shape": "自身",
+   "gain": 20,
+   "cost": 0,
+   "cooldown": 900,
+   "up": 0,
+   "wind": 6,
+   "active": 1,
+   "rest": 10,
+   "cancel": 0,
+   "buff": {
+    "by": 1.2,
+    "frames": 360,
+    "up": 60
+   }
+  },
+  "SK-06": {
+   "id": "SK-06",
+   "name": "震地",
+   "tags": [
+    "ultimate",
+    "physical",
+    "area",
+    "control"
+   ],
+   "unlock": 10,
+   "text": "600%，击退 3 m",
+   "grow": "倍率 +20%",
+   "shape": "以自身为圆心，半径 6 m",
+   "gain": 0,
+   "cost": 0,
+   "cooldown": 2700,
+   "form": "circle",
+   "r": 6,
+   "mult": 6,
+   "up": 0.2,
+   "wind": 24,
+   "active": 2,
+   "rest": 24,
+   "cancel": 12,
+   "push": 3
+  },
+  "EV-01": {
+   "id": "EV-01",
+   "name": "闪避",
+   "tags": [],
+   "unlock": 1,
+   "text": "前 9 帧免疫伤害，无视实体碰撞",
+   "grow": "不可升级",
+   "shape": "向输入方向冲刺 3 m，用时 0.2 秒",
+   "gain": 0,
+   "cost": 0,
+   "cooldown": 300,
+   "up": 0,
+   "wind": 0,
+   "active": 0,
+   "rest": 0,
+   "cancel": 0,
+   "dash": 3,
+   "frames": 12,
+   "immune": 9
+  }
+ },
+ "mobs": {
+  "MO-01": {
+   "id": "MO-01",
+   "name": "骷髅步兵",
+   "r": 0.5,
+   "hp": 30,
+   "dmg": 5,
+   "speed": 3,
+   "threat": 1,
+   "xp": 10,
+   "wind": 36,
+   "every": 90,
+   "hit": {
+    "form": "sector",
+    "arc": 90,
+    "r": 1.5
+   }
+  },
+  "MO-02": {
+   "id": "MO-02",
+   "name": "骷髅弓手",
+   "r": 0.45,
+   "hp": 20,
+   "dmg": 6,
+   "speed": 3,
+   "threat": 1.2,
+   "xp": 12,
+   "wind": 48,
+   "every": 120,
+   "shot": {
+    "speed": 8,
+    "range": 10
+   },
+   "keep": {
+    "near": 6,
+    "far": 10,
+    "shy": 4,
+    "flee": 120
+   }
+  },
+  "MO-03": {
+   "id": "MO-03",
+   "name": "食尸鬼",
+   "r": 0.35,
+   "hp": 15,
+   "dmg": 3,
+   "speed": 5.5,
+   "threat": 0.5,
+   "xp": 6,
+   "wind": 24,
+   "every": 60,
+   "hit": {
+    "form": "circle",
+    "r": 1
+   },
+   "pack": [
+    5,
+    8
+   ]
+  }
+ },
+ "elite": {
+  "hp": 8,
+  "dmg": 1.5,
+  "r": 1.3,
+  "xp": 8,
+  "threat": 6,
+  "affixes": {
+   "EA-01": {
+    "id": "EA-01",
+    "name": "迅捷",
+    "text": "移速 +40%，攻击间隔 −25%",
+    "speed": 1.4,
+    "every": 0.75
+   },
+   "EA-02": {
+    "id": "EA-02",
+    "name": "冰环",
+    "text": "每 6 秒在玩家脚下生成半径 2.5 m 的冰环，1.2 秒后爆炸，造成该精英 2 倍伤害（冰冷）并冻结 1 秒",
+    "every": 360,
+    "r": 2.5,
+    "wait": 72,
+    "dmg": 2,
+    "freeze": 60
+   },
+   "EA-03": {
+    "id": "EA-03",
+    "name": "护盾",
+    "text": "每 10 秒获得相当于 30% 最大生命的护盾，持续 4 秒",
+    "every": 600,
+    "part": 0.3,
+    "frames": 240
+   },
+   "EA-04": {
+    "id": "EA-04",
+    "name": "召唤",
+    "text": "生命首次降到 50% 时召唤 4 只 MO-03",
+    "at": 0.5,
+    "n": 4,
+    "who": "MO-03"
+   }
+  }
+ },
+ "boss": {
+  "id": "BO-01",
+  "name": "墓穴领主",
+  "r": 1.2,
+  "hp": 1500,
+  "dmg": 15,
+  "speed": 3.5,
+  "xp": 300,
+  "shift": 90,
+  "at": [
+   0.6,
+   0.25
+  ],
+  "sweep": {
+   "form": "sector",
+   "arc": 150,
+   "r": 5,
+   "wind": 48,
+   "mult": 1
+  },
+  "every": 150,
+  "charge": {
+   "form": "lane",
+   "len": 10,
+   "w": 2,
+   "wind": 60,
+   "mult": 1.5
+  },
+  "summon": {
+   "every": 900,
+   "n": 4,
+   "id": "MO-01"
+  },
+  "tomb": {
+   "every": 720,
+   "n": [
+    3,
+    5
+   ],
+   "r": 3,
+   "wait": 90,
+   "part": 0.4
+  },
+  "hurry": 0.7
+ },
+ "slots": {
+  "weapon": {
+   "id": "weapon",
+   "name": "武器",
+   "powers": [
+    "PW-01",
+    "PW-02",
+    "PW-05"
+   ],
+   "dmg": 10,
+   "by": 1.12
+  },
+  "chest": {
+   "id": "chest",
+   "name": "胸甲",
+   "powers": [
+    "PW-03",
+    "PW-04"
+   ],
+   "armor": 6
+  },
+  "head": {
+   "id": "head",
+   "name": "头盔",
+   "powers": [
+    "PW-04"
+   ],
+   "armor": 4
+  },
+  "hands": {
+   "id": "hands",
+   "name": "手套",
+   "powers": [
+    "PW-01",
+    "PW-05"
+   ],
+   "armor": 3
+  },
+  "feet": {
+   "id": "feet",
+   "name": "鞋",
+   "powers": [
+    "PW-03"
+   ],
+   "armor": 3
+  },
+  "neck": {
+   "id": "neck",
+   "name": "项链",
+   "powers": [
+    "PW-02",
+    "PW-04"
+   ]
+  },
+  "ring": {
+   "id": "ring",
+   "name": "戒指",
+   "powers": [
+    "PW-01",
+    "PW-03"
+   ]
+  }
+ },
+ "affixes": {
+  "AF-01": {
+   "id": "AF-01",
+   "text": "最大生命 +N",
+   "stat": "life",
+   "kind": "P",
+   "slots": [
+    "head",
+    "chest",
+    "neck",
+    "ring"
+   ],
+   "pct": false,
+   "lo": 8,
+   "hi": 80
+  },
+  "AF-02": {
+   "id": "AF-02",
+   "text": "护甲 +N",
+   "stat": "armor",
+   "kind": "P",
+   "slots": [
+    "head",
+    "chest",
+    "hands",
+    "feet"
+   ],
+   "pct": false,
+   "lo": 2,
+   "hi": 40
+  },
+  "AF-03": {
+   "id": "AF-03",
+   "text": "暴击率 +%",
+   "stat": "crit",
+   "kind": "P",
+   "slots": [
+    "hands",
+    "neck",
+    "ring"
+   ],
+   "pct": true,
+   "lo": 0.02,
+   "hi": 0.08
+  },
+  "AF-04": {
+   "id": "AF-04",
+   "text": "暴击伤害 +%",
+   "stat": "critDmg",
+   "kind": "P",
+   "slots": [
+    "weapon",
+    "ring"
+   ],
+   "pct": true,
+   "lo": 0.1,
+   "hi": 0.4
+  },
+  "AF-05": {
+   "id": "AF-05",
+   "text": "攻击速度 +%",
+   "stat": "haste",
+   "kind": "P",
+   "slots": [
+    "weapon",
+    "hands"
+   ],
+   "pct": true,
+   "lo": 0.03,
+   "hi": 0.1
+  },
+  "AF-06": {
+   "id": "AF-06",
+   "text": "[核心] 技能伤害 +%",
+   "stat": "tag:core",
+   "kind": "A",
+   "slots": [
+    "weapon",
+    "neck"
+   ],
+   "pct": true,
+   "lo": 0.08,
+   "hi": 0.3
+  },
+  "AF-07": {
+   "id": "AF-07",
+   "text": "[引导] 技能伤害 +%",
+   "stat": "tag:channel",
+   "kind": "A",
+   "slots": [
+    "weapon",
+    "hands"
+   ],
+   "pct": true,
+   "lo": 0.08,
+   "hi": 0.3
+  },
+  "AF-08": {
+   "id": "AF-08",
+   "text": "[范围] 技能伤害 +%",
+   "stat": "tag:area",
+   "kind": "A",
+   "slots": [
+    "weapon",
+    "neck"
+   ],
+   "pct": true,
+   "lo": 0.06,
+   "hi": 0.24
+  },
+  "AF-09": {
+   "id": "AF-09",
+   "text": "[终极] 技能伤害 +%",
+   "stat": "tag:ultimate",
+   "kind": "A",
+   "slots": [
+    "weapon",
+    "head"
+   ],
+   "pct": true,
+   "lo": 0.1,
+   "hi": 0.4
+  },
+  "AF-10": {
+   "id": "AF-10",
+   "text": "对精英伤害 +%",
+   "stat": "elite",
+   "kind": "A",
+   "slots": [
+    "weapon",
+    "ring"
+   ],
+   "pct": true,
+   "lo": 0.08,
+   "hi": 0.3
+  },
+  "AF-11": {
+   "id": "AF-11",
+   "text": "对易伤目标伤害 +%",
+   "stat": "vuln",
+   "kind": "X",
+   "slots": [
+    "weapon",
+    "neck",
+    "ring"
+   ],
+   "pct": true,
+   "lo": 0.05,
+   "hi": 0.15
+  },
+  "AF-12": {
+   "id": "AF-12",
+   "text": "对减速目标伤害 +%",
+   "stat": "slowed",
+   "kind": "A",
+   "slots": [
+    "hands",
+    "ring"
+   ],
+   "pct": true,
+   "lo": 0.08,
+   "hi": 0.3
+  },
+  "AF-13": {
+   "id": "AF-13",
+   "text": "冷却缩减 %",
+   "stat": "cdr",
+   "kind": "P",
+   "slots": [
+    "head",
+    "neck"
+   ],
+   "pct": true,
+   "lo": 0.03,
+   "hi": 0.12
+  },
+  "AF-14": {
+   "id": "AF-14",
+   "text": "怒气上限 +N",
+   "stat": "rageMax",
+   "kind": "P",
+   "slots": [
+    "head",
+    "chest"
+   ],
+   "pct": false,
+   "lo": 5,
+   "hi": 20
+  },
+  "AF-15": {
+   "id": "AF-15",
+   "text": "怒气生成 +%",
+   "stat": "rageGen",
+   "kind": "P",
+   "slots": [
+    "hands",
+    "ring"
+   ],
+   "pct": true,
+   "lo": 0.05,
+   "hi": 0.2
+  },
+  "AF-16": {
+   "id": "AF-16",
+   "text": "击杀回复生命 +N",
+   "stat": "onKill",
+   "kind": "P",
+   "slots": [
+    "weapon",
+    "ring"
+   ],
+   "pct": false,
+   "lo": 1,
+   "hi": 12
+  },
+  "AF-17": {
+   "id": "AF-17",
+   "text": "移动速度 +%",
+   "stat": "speed",
+   "kind": "P",
+   "slots": [
+    "feet"
+   ],
+   "pct": true,
+   "lo": 0.04,
+   "hi": 0.12
+  },
+  "AF-18": {
+   "id": "AF-18",
+   "text": "闪避冷却 −%",
+   "stat": "dodgeCdr",
+   "kind": "P",
+   "slots": [
+    "feet"
+   ],
+   "pct": true,
+   "lo": 0.05,
+   "hi": 0.15
+  },
+  "AF-19": {
+   "id": "AF-19",
+   "text": "控制效果时长 +%",
+   "stat": "control",
+   "kind": "P",
+   "slots": [
+    "hands",
+    "neck"
+   ],
+   "pct": true,
+   "lo": 0.05,
+   "hi": 0.2
+  },
+  "AF-20": {
+   "id": "AF-20",
+   "text": "受到近战伤害 −%",
+   "stat": "melee",
+   "kind": "X",
+   "slots": [
+    "chest"
+   ],
+   "pct": true,
+   "lo": 0.03,
+   "hi": 0.1
+  },
+  "AF-21": {
+   "id": "AF-21",
+   "text": "受到远程伤害 −%",
+   "stat": "ranged",
+   "kind": "X",
+   "slots": [
+    "chest",
+    "feet"
+   ],
+   "pct": true,
+   "lo": 0.03,
+   "hi": 0.1
+  },
+  "AF-22": {
+   "id": "AF-22",
+   "text": "指定技能等级 +N",
+   "stat": "skill",
+   "kind": "P",
+   "slots": [
+    "head",
+    "chest",
+    "hands"
+   ],
+   "pct": false,
+   "lo": 1,
+   "hi": 2
+  }
+ },
+ "powers": {
+  "PW-01": {
+   "id": "PW-01",
+   "name": "裂地回响",
+   "on": "SK-02",
+   "text": "首次判定 0.5 秒后，在同一位置以相同形状再判定一次，倍率为原倍率的 50%",
+   "skill": "SK-02",
+   "wait": 30,
+   "part": 0.5
+  },
+  "PW-02": {
+   "id": "PW-02",
+   "name": "漩涡之心",
+   "on": "SK-03",
+   "text": "引导期间每秒把 5 m 内的敌人向你拉近 1 m",
+   "skill": "SK-03",
+   "r": 5,
+   "pull": 1
+  },
+  "PW-03": {
+   "id": "PW-03",
+   "name": "碎骨跃击",
+   "on": "SK-04",
+   "text": "落地后留下半径 3 m 的震荡区，持续 3 秒，区内敌人持续处于易伤",
+   "skill": "SK-04",
+   "r": 3,
+   "frames": 180
+  },
+  "PW-04": {
+   "id": "PW-04",
+   "name": "怒火循环",
+   "on": "[位移]、[增益]",
+   "text": "每累计消耗 100 怒气，所有 [位移] 和 [增益] 技能的剩余冷却 −2 秒",
+   "skill": null,
+   "per": 100,
+   "less": 120
+  },
+  "PW-05": {
+   "id": "PW-05",
+   "name": "分裂劈砍",
+   "on": "SK-01",
+   "text": "额外向左右 ±30° 各发射 1 道冲击波　投射物，射程 6 m，速度 15 m/s，倍率 60%，无限穿透",
+   "skill": "SK-01",
+   "turn": 30,
+   "range": 6,
+   "speed": 15,
+   "part": 0.6
+  }
+ },
+ "feel": {
+  "F-HIT-01": {
+   "name": "普通命中",
+   "stop": 2,
+   "flash": 2,
+   "shake": null,
+   "push": 0.15,
+   "size": 1
+  },
+  "F-HIT-02": {
+   "name": "暴击",
+   "stop": 4,
+   "flash": 2,
+   "shake": [
+    0.1,
+    6
+   ],
+   "push": 0.25,
+   "size": 1.4
+  },
+  "F-HIT-03": {
+   "name": "击杀",
+   "stop": 3,
+   "flash": 0,
+   "shake": [
+    0.05,
+    4
+   ],
+   "push": 0,
+   "size": 1
+  },
+  "F-HIT-04": {
+   "name": "终极技能命中",
+   "stop": 6,
+   "flash": 3,
+   "shake": [
+    0.3,
+    12
+   ],
+   "push": 0,
+   "size": 1.6
+  },
+  "F-HIT-05": {
+   "name": "玩家受击",
+   "stop": 0,
+   "flash": 3,
+   "shake": null,
+   "push": 0,
+   "size": 1
+  },
+  "F-HIT-06": {
+   "name": "玩家生命低于 30%",
+   "stop": 0,
+   "flash": 0,
+   "shake": null,
+   "push": 0,
+   "size": 1
+  }
+ },
+ "builds": {
+  "A": {
+   "skills": [
+    "SK-03",
+    "SK-01",
+    "SK-04",
+    "SK-05"
+   ],
+   "power": "PW-02",
+   "slot": "neck",
+   "affixes": [
+    {
+     "id": "AF-07",
+     "slot": "weapon"
+    },
+    {
+     "id": "AF-14",
+     "slot": "head"
+    },
+    {
+     "id": "AF-15",
+     "slot": "hands"
+    }
+   ],
+   "how": "近身聚怪，战吼可用即开，旋风缺怒时用基础技"
+  },
+  "B": {
+   "skills": [
+    "SK-02",
+    "SK-01",
+    "SK-05",
+    "SK-06"
+   ],
+   "power": "PW-01",
+   "slot": "ring",
+   "affixes": [
+    {
+     "id": "AF-06",
+     "slot": "weapon"
+    },
+    {
+     "id": "AF-08",
+     "slot": "neck"
+    },
+    {
+     "id": "AF-12",
+     "slot": "hands"
+    }
+   ],
+   "how": "战吼后震地，正对目标猛击，保留回响命中角度"
+  },
+  "C": {
+   "skills": [
+    "SK-04",
+    "SK-01",
+    "SK-05",
+    "SK-02"
+   ],
+   "power": "PW-03",
+   "slot": "feet",
+   "affixes": [
+    {
+     "id": "AF-11",
+     "slot": "weapon"
+    },
+    {
+     "id": "AF-13",
+     "slot": "head"
+    },
+    {
+     "id": "AF-15",
+     "slot": "hands"
+    }
+   ],
+   "how": "跃击落地开战吼，区内猛击，缺怒补基础技"
+  }
+ },
+ "takes": [
+  {
+   "id": "M01-01",
+   "name": "点击、跟随与急停",
+   "kind": "核心"
+  },
+  {
+   "id": "M01-02",
+   "name": "绕障与不可达目标",
+   "kind": "核心"
+  },
+  {
+   "id": "M01-03",
+   "name": "拥挤与脱围",
+   "kind": "核心"
+  },
+  {
+   "id": "M01-04",
+   "name": "闪避距离与免伤窗口",
+   "kind": "核心"
+  },
+  {
+   "id": "M01-06",
+   "name": "拾取与攻击优先级",
+   "kind": "核心"
+  },
+  {
+   "id": "M01-07",
+   "name": "镜头、遮挡与屏幕边界",
+   "kind": "核心"
+  },
+  {
+   "id": "M02-01",
+   "name": "起手、命中与中断",
+   "kind": "核心"
+  },
+  {
+   "id": "M02-02",
+   "name": "输入缓存与取消窗口",
+   "kind": "核心"
+  },
+  {
+   "id": "M02-03",
+   "name": "攻速缩放与断点",
+   "kind": "核心"
+  },
+  {
+   "id": "M02-04",
+   "name": "形状边界与命中快照",
+   "kind": "核心"
+  },
+  {
+   "id": "M02-05",
+   "name": "投射物、穿透与连锁",
+   "kind": "核心"
+  },
+  {
+   "id": "M02-06",
+   "name": "引导与移动施法",
+   "kind": "核心"
+  },
+  {
+   "id": "M02-11",
+   "name": "命中反馈与表现隔离",
+   "kind": "核心"
+  },
+  {
+   "id": "M03-01",
+   "name": "药水、补充与过量治疗",
+   "kind": "核心"
+  },
+  {
+   "id": "M03-02",
+   "name": "同帧致死与击杀归属",
+   "kind": "核心"
+  },
+  {
+   "id": "M03-03",
+   "name": "乘区与取整",
+   "kind": "核心"
+  },
+  {
+   "id": "M03-04",
+   "name": "暴击与易伤",
+   "kind": "核心"
+  },
+  {
+   "id": "M03-05",
+   "name": "护甲与减伤上限",
+   "kind": "核心"
+  },
+  {
+   "id": "M03-10",
+   "name": "控制强度与刷新",
+   "kind": "核心"
+  },
+  {
+   "id": "M04-01",
+   "name": "资源上限、脱战与例外技能",
+   "kind": "核心"
+  },
+  {
+   "id": "M04-02",
+   "name": "生成与消耗循环",
+   "kind": "核心"
+  },
+  {
+   "id": "M04-03",
+   "name": "引导与标签",
+   "kind": "核心"
+  },
+  {
+   "id": "M05-01",
+   "name": "主动操作的生存收益",
+   "kind": "核心"
+  },
+  {
+   "id": "M05-02",
+   "name": "感知与连锁警戒",
+   "kind": "核心"
+  },
+  {
+   "id": "M05-03",
+   "name": "追击、撤退与包围",
+   "kind": "核心"
+  },
+  {
+   "id": "M05-04",
+   "name": "遭遇预算与怪群规模",
+   "kind": "核心"
+  },
+  {
+   "id": "M06-01",
+   "name": "首领重试与阶段清场",
+   "kind": "核心"
+  },
+  {
+   "id": "M06-02",
+   "name": "精英词缀组合",
+   "kind": "核心"
+  },
+  {
+   "id": "M06-04",
+   "name": "多阶段首领",
+   "kind": "核心"
+  },
+  {
+   "id": "M06-05",
+   "name": "读招与躲避",
+   "kind": "核心"
+  },
+  {
+   "id": "M07-01",
+   "name": "升级与解锁",
+   "kind": "核心"
+  },
+  {
+   "id": "M08-01",
+   "name": "威能全表与卸装回归",
+   "kind": "核心"
+  },
+  {
+   "id": "M08-02",
+   "name": "装备部位与基础值",
+   "kind": "核心"
+  },
+  {
+   "id": "M08-03",
+   "name": "稀有度与词缀池",
+   "kind": "核心"
+  },
+  {
+   "id": "M08-04",
+   "name": "词缀的实际用途",
+   "kind": "核心"
+  },
+  {
+   "id": "M08-05",
+   "name": "传奇威能改变动作",
+   "kind": "核心"
+  },
+  {
+   "id": "M09-01",
+   "name": "掉落辨识与稀有反馈",
+   "kind": "核心"
+  },
+  {
+   "id": "M09-02",
+   "name": "怪物掉落与品质保底",
+   "kind": "核心"
+  },
+  {
+   "id": "M09-03",
+   "name": "首件传奇与掉落空窗",
+   "kind": "核心"
+  },
+  {
+   "id": "M09-04",
+   "name": "真实换装收益",
+   "kind": "核心"
+  },
+  {
+   "id": "M09-08",
+   "name": "专属掉落与定向刷取",
+   "kind": "扩展"
+  },
+  {
+   "id": "M10-01",
+   "name": "全技能轮换与单键支配",
+   "kind": "核心"
+  },
+  {
+   "id": "M10-02",
+   "name": "成型流派的场景优势",
+   "kind": "核心"
+  },
+  {
+   "id": "M10-03",
+   "name": "随机成型与核心替代",
+   "kind": "核心"
+  },
+  {
+   "id": "M10-04",
+   "name": "组合协同与行为变化",
+   "kind": "核心"
+  },
+  {
+   "id": "M10-17",
+   "name": "完整转型与方案保存",
+   "kind": "扩展"
+  },
+  {
+   "id": "M11-01",
+   "name": "程序化地牢拓扑",
+   "kind": "核心"
+  },
+  {
+   "id": "M11-02",
+   "name": "通行与防卡关",
+   "kind": "核心"
+  },
+  {
+   "id": "M12-01",
+   "name": "深度成长与断崖",
+   "kind": "核心"
+  },
+  {
+   "id": "M12-02",
+   "name": "入口复活与战场恢复",
+   "kind": "核心"
+  },
+  {
+   "id": "M13-03",
+   "name": "材料合成与烹饪",
+   "kind": "扩展"
+  },
+  {
+   "id": "M14-01",
+   "name": "货币与材料收支",
+   "kind": "扩展"
+  },
+  {
+   "id": "M15-01",
+   "name": "背包容量与掉落保留",
+   "kind": "核心"
+  },
+  {
+   "id": "M16-01",
+   "name": "进度型秘境",
+   "kind": "扩展"
+  },
+  {
+   "id": "M16-12",
+   "name": "信标成本与越级风险",
+   "kind": "扩展"
+  },
+  {
+   "id": "M16-15",
+   "name": "终局失败后的恢复",
+   "kind": "扩展"
+  },
+  {
+   "id": "M18-01",
+   "name": "离线存档与中断恢复",
+   "kind": "扩展"
+  },
+  {
+   "id": "M20-01",
+   "name": "可复现与表现隔离",
+   "kind": "核心"
+  },
+  {
+   "id": "M20-02",
+   "name": "冷启动与首分钟引导",
+   "kind": "核心"
+  },
+  {
+   "id": "M20-03",
+   "name": "端到端输入延迟",
+   "kind": "核心"
+  },
+  {
+   "id": "M20-04",
+   "name": "常规帧率与高密度压力",
+   "kind": "核心"
+  },
+  {
+   "id": "M20-05",
+   "name": "动作、音画与界面辨识",
+   "kind": "核心"
+  },
+  {
+   "id": "M20-07",
+   "name": "五分钟地牢与选择密度",
+   "kind": "核心"
+  },
+  {
+   "id": "M20-08",
+   "name": "15 分钟核心体验与版本盲测",
+   "kind": "核心"
+  },
+  {
+   "id": "M20-14",
+   "name": "从首次掉落到再次挑战",
+   "kind": "核心"
+  }
+ ]
+}

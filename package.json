@@ -1,0 +1,12 @@
+{
+  "name": "tomb-lord",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "node build/read-md.mjs",
+    "art": "node build/pack-art.mjs",
+    "build": "node build/bundle.mjs",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "devDependencies": { "esbuild": "0.25.12", "meshoptimizer": "0.22.0", "three": "0.187.0" }
+}
